@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+target/data/users.db
+results/latest.json
+results/captured_flags.json
